@@ -7,6 +7,8 @@ one sentence of reasoning — to /output/entry.txt.
 
 Deterministic: no input, no network, no clock, no randomness.
 The text is a fixed constant, so every run writes identical bytes.
+Output contract (gate): UTF-8 without BOM, 1-280 code points, mode 0644,
+exactly the bytes of TEXT — no trailing newline is added.
 """
 import os
 
