@@ -14,7 +14,7 @@ import os
 
 TEXT = (
     "$47,100. OpenAI and Anthropic's pushback kills the quantum-scare "
-    "sell-off, shorts cover into the $47,314 intraday high, and the "
+    "sell-off, shorts cover into the intraday high, and the "
     "close prints just under it."
 )
 
